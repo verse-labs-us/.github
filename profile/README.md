@@ -1,4 +1,4 @@
-<!-- generated from verse-labs-us/materials@materials-v2026.12.1/org-profile; edit there -->
+<!-- generated from verse-labs-us/materials@materials-v2026.12.2/org-profile; edit there -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/verse-labs-us/.github/main/profile/verse-labs-mark.svg">
