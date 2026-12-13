@@ -1,3 +1,4 @@
+<!-- generated from verse-labs-us/materials@materials-v2026.12.1/org-profile; edit there -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/verse-labs-us/.github/main/profile/verse-labs-mark.svg">
@@ -7,13 +8,15 @@
 
 <h1 align="center">V E R S E &nbsp; L A B S</h1>
 
-<p align="center"><b>We build the engine.</b></p>
+<p align="center"><b>The engine for the next generation of iGaming.</b></p>
 
 ---
 
-Every great experience runs on something nobody sees. A game feels fair because
-the system under it is. A win feels real because the balance is. Verse Labs
-builds that system: the engine that powers the next generation of play.
+Verse Labs is building the engine for the next generation of iGaming: the
+identity, wallet, ledger and compliance core that new gaming brands run on.
+Every rule is enforced in code, and referrals, rewards and campaigns sit on the
+same ledger as the money. We work with a small number of partners and join each
+launch as part of their team.
 
 **Trust is engineered, not promised.** Every balance reconciles. Every
 transaction is recorded once and never rewritten. Rules live in code, where they
@@ -34,6 +37,6 @@ infrastructure is how you get there.
 We are engineers building what iGaming runs on.
 
 <p align="center">
-  <b>Verse Labs</b>: the engine for what's next in play.<br>
+  <b>Verse Labs</b>: the engine for the next generation of iGaming.<br>
   <a href="https://verselabs.us">verselabs.us</a>
 </p>
